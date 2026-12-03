@@ -1,8 +1,8 @@
 # About me
 
-I’m Claire Torrez, a cybersecurity advisory consultant working in GRC engineering, IT audit, and cloud compliance. My work includes CMMC and FedRAMP readiness, control scoping, and evidence review. I build tools that help teams test controls and prepare evidence for assessment.
+Hi, I'm Claire, a Cybersecurity Advisory Consultant working in GRC engineering, IT audit, and cloud compliance. My work includes ISO 27001, SOC 2, CMMC, FedRAMP readiness, control scoping, and evidence review. I build tools that help teams test controls and prepare evidence for assessment.
 
-## Selected projects
+## Projects
 
 - [IT General Controls Testing](https://github.com/clairetorrez/itgc-testing). An audit case study with a 10-control workbook, eight manual tests using fictional records, and two reproducible Linux checks using evidence from an Ubuntu lab VM.
 - [CyberGRC Radar](https://cybergrc-radar.vercel.app/). A directory of cybersecurity and GRC learning opportunities. GitHub Actions discovers offers, verifies details against provider pages, and rechecks listings over time.

@@ -2,7 +2,7 @@
 
 Cyber Defense and Readiness Consultant advising clients on IT audit readiness, technology risk, and security compliance across CMMC, FedRAMP, ISO 27001, and SOC 2. My work covers scoping, gap analysis, control mapping, evidence preparation, and remediation tracking.
 
-I'm building hands-on GRC engineering skills through control testing, cloud compliance labs, and evidence automation, and I'm pursuing an MPS in Cybersecurity Analytics and Operations at Penn State with a developing focus on AI governance and assurance.
+I'm building hands-on GRC engineering skills through control testing, cloud compliance labs, and evidence automation, and I'm pursuing an MPS in Cybersecurity Analytics and Operations at Penn State with a focus on AI governance and assurance.
 
 The best way to reach me is [LinkedIn](https://www.linkedin.com/in/clairetorrez/).
 

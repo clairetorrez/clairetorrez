@@ -15,4 +15,4 @@ The best way to reach me is [LinkedIn](https://www.linkedin.com/in/clairetorrez/
 ## Learning
 
 - [CGEP Labs](https://github.com/clairetorrez/cgep-labs). Implementations and supporting evidence from the GRC Engineering Club's CGEP labs, added as I complete each one.
-- [GRC Engineering Roadmap](https://grc-engineering-roadmap.vercel.app/) ([repo](https://grc-engineering-roadmap.vercel.app/)). A self-directed roadmap of labs, milestones, and progress tracking for building GRC engineering skills.
+- [GRC Engineering Roadmap](https://grc-engineering-roadmap.vercel.app/). A self-directed roadmap of labs, milestones, and progress tracking for building GRC engineering skills.

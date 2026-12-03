@@ -10,7 +10,7 @@ The best way to reach me is [LinkedIn](https://www.linkedin.com/in/clairetorrez/
 
 - [IT General Controls Testing](https://github.com/clairetorrez/itgc-testing). An audit case study with a 10-control workbook, eight manual tests using fictional records, and two reproducible Linux checks using evidence from an Ubuntu lab VM.
 - [CMMC Practitioner Hub](https://cmmc-practitioner-hub.vercel.app/). A CMMC Level 2 reference for scoping, assessment objectives, and evidence preparation.
-- [CyberGRC Radar](https://cybergrc-radar.vercel.app/). A directory of cybersecurity and GRC learning opportunities. GitHub Actions discovers offers, verifies details against provider pages, and rechecks listings over time.
+- [CyberGRC Radar](https://cybergrc-radar.vercel.app/). A cybersecurity and GRC directory that tracks discounts on exams, courses, certifications, volunteer opportunities, scholarships, and more in one place. GitHub Actions discovers offers daily, verifies details against provider pages, and rechecks listings over time.
 
 ## Learning
 

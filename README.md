@@ -1,8 +1,8 @@
 # About me
 
-Hi, I’m Claire, a Cyber Defense and Readiness Consultant at Fortreum. I advise clients on IT audit, technology risk, and security compliance, including CMMC, FedRAMP, ISO 27001, HIPAA, and SOC 2. My work includes scoping, gap analysis, control mapping, evidence preparation, and remediation tracking.
+Cyber Defense and Readiness Consultant, I advise clients on IT audit, technology risk, and security compliance, including CMMC, FedRAMP, ISO 27001, and SOC 2. My work includes scoping, gap analysis, control mapping, evidence preparation, and remediation tracking.
 
-On GitHub, I’m building hands-on GRC engineering skills through control testing, cloud compliance labs, and evidence automation. I’m also pursuing an MPS in Cybersecurity Analytics and Operations at Penn State, with a growing interest in AI governance and assurance.
+I’m building hands-on GRC engineering skills through control testing, cloud compliance labs, and evidence automation. I’m also pursuing an MPS in Cybersecurity Analytics and Operations at Penn State, with a growing interest in AI governance and assurance.
 
 ## Projects
 

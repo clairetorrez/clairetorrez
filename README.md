@@ -1,10 +1,14 @@
 # Claire Torrez
 
-**Cybersecurity & Compliance | IT Audit | GRC Engineering**
+**IT Audit | Technology Risk | GRC Engineering | Cloud Assurance**
 
-I'm a Cyber Defense and Readiness Consultant at Fortreum, advising organizations in regulated industries on IT audit readiness, technology risk, and security compliance.
+I'm an IT audit, technology risk, and cybersecurity compliance specialist, advising clients on CMMC, FedRAMP, ISO 27001, HIPAA, and SOC 2.
 
-I'm developing hands-on GRC engineering skills through compliance as code, automated control testing, cloud security, and evidence automation. My portfolio documents how I translate security requirements into technical implementations and reproducible audit evidence.
+My experience includes security control assessments, audit readiness, Salesforce consulting, quality assurance, and regulated system validation across healthcare, life sciences, and pharmaceutical industries, as well as supporting federal and public sector initiatives.
+
+My technical projects focus on compliance as code, cloud security, automated control testing, and evidence automation. This portfolio documents practical implementations with an emphasis on security control verification and reproducible audit evidence.
+
+I also develop technical projects and resources for the GRC community.
 
 [Portfolio](https://clairetorrez.github.io/) | [LinkedIn](https://www.linkedin.com/in/clairetorrez/)
 
@@ -40,12 +44,14 @@ Hands-on implementations through the GRC Engineering Club's CGE-P curriculum.
 
 ### Audit, Risk & Compliance
 
-- Security control assessments
+- Security control assessments and audit readiness
 - IT general controls testing
-- CMMC, FedRAMP, NIST, ISO 27001, SOC 2, and HIPAA
+- CMMC, FedRAMP, NIST SP 800-53, NIST SP 800-171, ISO 27001, SOC 2, and HIPAA
 - Control mapping and evidence validation
-- System security plans and remediation tracking
+- Technology risk and remediation planning
+- System security plans and POA&Ms
 - Regulated system validation and quality assurance
+- Salesforce implementation and requirements traceability
 
 ### Hands-on Technical Implementation
 
@@ -53,16 +59,20 @@ Hands-on implementations through the GRC Engineering Club's CGE-P curriculum.
 - Terraform and infrastructure as code
 - OPA/Rego and policy as code
 - Python, Bash, and Linux
-- GitHub Actions and CI/CD
+- Git and GitHub Actions
+- CI/CD compliance gates
 - Automated control testing
+- Cloud security configuration verification
 - Evidence integrity and chain of custody
 
-### Currently Developing
+## Areas of Interest
 
-- Continuous compliance monitoring
-- Cloud security engineering
-- Compliance automation
-- AI governance and technical assurance
+- Technical IT audit and cloud assurance
+- GRC engineering and compliance automation
+- Continuous control monitoring
+- Cloud security architecture
+- DevSecOps and security assurance
+- AI governance and assurance
 
 ## Education & Professional Development
 
@@ -72,8 +82,16 @@ Hands-on implementations through the GRC Engineering Club's CGE-P curriculum.
 | In Progress | GRC Engineering Practitioner (CGE-P) |
 | Completed | Certified GRC Engineer, Auditor Specialty (CGE-AUD) |
 | Completed | ISO/IEC 27701 Lead Auditor |
-| Completed | CMMC Registered Practitioner |
+| Completed | CMMC Registered Practitioner (RP) |
 | Completed | AWS Certified Cloud Practitioner |
-| Completed | Microsoft Azure Fundamentals |
+| Completed | Microsoft Azure Fundamentals (AZ-900) |
 
-[View my full portfolio and credentials](https://clairetorrez.github.io/)
+## Community Contributions
+
+- Creator of the GRCmas community learning challenge
+- Developer of open-access GRC tools and educational resources
+- Active member of the GRC Engineering Club
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/clairetorrez/) | [Professional Portfolio](https://clairetorrez.github.io/)

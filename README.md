@@ -1,14 +1,10 @@
 # Claire Torrez
 
-**Cybersecurity Compliance | GRC Engineering | Cloud Assurance**
+**IT Audit | Technology Risk | Cybersecurity GRC | Cloud Assurance**
 
-I'm a cybersecurity compliance specialist, advising clients on CMMC, FedRAMP, ISO 27001, HIPAA, and SOC 2.
+I support security control assessments, audit readiness, and remediation across federal and regulated environments. My background includes Salesforce consulting, regulated system validation, and QA program development.
 
-My experience includes security control assessments, audit readiness, Salesforce consulting, quality assurance, and regulated system validation across healthcare, life sciences, and pharmaceutical industries, as well as supporting federal and public sector initiatives.
-
-My technical projects focus on compliance as code, cloud security, automated control testing, and evidence automation. This portfolio documents practical implementations with an emphasis on security control verification and reproducible audit evidence.
-
-I also develop technical projects and resources for the GRC community.
+I build practical solutions for compliance as code, automated control testing, and audit evidence.
 
 [Portfolio](https://clairetorrez.github.io/) | [LinkedIn](https://www.linkedin.com/in/clairetorrez/)
 
@@ -40,59 +36,20 @@ Hands-on implementations through the GRC Engineering Club's CGE-P curriculum.
 | [CyberGRC Radar](https://cybergrc-radar.vercel.app/) | Automated discovery of cybersecurity training and career resources |
 | [GRC Engineering Roadmap](https://grc-engineering-roadmap.vercel.app/) | Structured technical learning paths, labs, and progress tracking |
 
-## Professional & Technical Experience
+## Core Skills
 
-### Audit, Risk & Compliance
+- **Audit & compliance:** ITGCs, CMMC, FedRAMP, NIST SP 800-53/171, ISO 27001, SOC 2, HIPAA
+- **Control assurance:** Evidence validation, control mapping, SSPs, POA&Ms, remediation
+- **Engineering:** AWS, Google Cloud, Terraform, OPA/Rego, Python, Bash, Linux, GitHub Actions
+- **Automation:** CI/CD compliance gates, control testing, evidence integrity
 
-- Security control assessments and audit readiness
-- IT general controls testing
-- CMMC, FedRAMP, NIST SP 800-53, NIST SP 800-171, ISO 27001, SOC 2, and HIPAA
-- Control mapping and evidence validation
-- Technology risk and remediation planning
-- System security plans and POA&Ms
-- Regulated system validation and quality assurance
-- Salesforce implementation and requirements traceability
+## Education & Credentials
 
-### Hands-on Technical Implementation
+- MPS, Cybersecurity Analytics and Operations, Penn State (in progress)
+- CGE-P (in progress)
+- CGE-AUD, ISO/IEC 27701 Lead Auditor, CMMC RP
+- AWS Certified Cloud Practitioner, Microsoft Azure Fundamentals (AZ-900)
 
-- AWS and Google Cloud
-- Terraform and infrastructure as code
-- OPA/Rego and policy as code
-- Python, Bash, and Linux
-- Git and GitHub Actions
-- CI/CD compliance gates
-- Automated control testing
-- Cloud security configuration verification
-- Evidence integrity and chain of custody
+## Community
 
-## Areas of Interest
-
-- Technical IT audit and cloud assurance
-- GRC engineering and compliance automation
-- Continuous control monitoring
-- Cloud security architecture
-- DevSecOps and security assurance
-- AI governance and assurance
-
-## Education & Professional Development
-
-| Status | Milestone |
-|---|---|
-| In Progress | MPS, Cybersecurity Analytics and Operations, Penn State |
-| In Progress | GRC Engineering Practitioner (CGE-P) |
-| Completed | Certified GRC Engineer, Auditor Specialty (CGE-AUD) |
-| Completed | ISO/IEC 27701 Lead Auditor |
-| Completed | CMMC Certified Professional (CCP) |
-| Completed | CMMC Registered Practitioner (RP) |
-| Completed | AWS Certified Cloud Practitioner |
-| Completed | Microsoft Azure Fundamentals (AZ-900) |
-
-## Community Contributions
-
-- Creator of the GRCmas community learning challenge
-- Developer of open-access GRC tools and educational resources
-- Active member of the GRC Engineering Club
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/clairetorrez/) | [Professional Portfolio](https://clairetorrez.github.io/)
+Creator of GRCmas, developer of open-access GRC resources, and member of the GRC Engineering Club.

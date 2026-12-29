@@ -1,8 +1,8 @@
 # Claire Torrez
 
-**IT Audit | Technology Risk | GRC Engineering | Cloud Assurance**
+**Cybersecurity Compliance | GRC Engineering | Cloud Assurance**
 
-I'm an IT audit, technology risk, and cybersecurity compliance specialist, advising clients on CMMC, FedRAMP, ISO 27001, HIPAA, and SOC 2.
+I'm a cybersecurity compliance specialist, advising clients on CMMC, FedRAMP, ISO 27001, HIPAA, and SOC 2.
 
 My experience includes security control assessments, audit readiness, Salesforce consulting, quality assurance, and regulated system validation across healthcare, life sciences, and pharmaceutical industries, as well as supporting federal and public sector initiatives.
 

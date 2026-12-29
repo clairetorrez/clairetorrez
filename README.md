@@ -47,7 +47,7 @@ Hands-on implementations through the GRC Engineering Club's CGE-P curriculum.
 
 - MPS, Cybersecurity Analytics and Operations, Penn State (in progress)
 - CGE-P (in progress)
-- CGE-AUD, ISO/IEC 27701 Lead Auditor, CMMC RP
+- CGE-AUD, ISO/IEC 27701 Lead Auditor, CMMC Certified Professional (CCP), CMMC RP
 - AWS Certified Cloud Practitioner, Microsoft Azure Fundamentals (AZ-900)
 
 ## Community

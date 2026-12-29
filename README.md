@@ -82,6 +82,7 @@ Hands-on implementations through the GRC Engineering Club's CGE-P curriculum.
 | In Progress | GRC Engineering Practitioner (CGE-P) |
 | Completed | Certified GRC Engineer, Auditor Specialty (CGE-AUD) |
 | Completed | ISO/IEC 27701 Lead Auditor |
+| Completed | CMMC Certified Professional (CCP) |
 | Completed | CMMC Registered Practitioner (RP) |
 | Completed | AWS Certified Cloud Practitioner |
 | Completed | Microsoft Azure Fundamentals (AZ-900) |

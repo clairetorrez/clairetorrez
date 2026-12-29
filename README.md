@@ -1,6 +1,6 @@
 # Claire Torrez
 
-**IT Audit | Technology Risk | Cybersecurity GRC | Cloud Assurance**
+**Cybersecurity Compliance Consultant**
 
 I support security control assessments, audit readiness, and remediation across federal and regulated environments. My background includes Salesforce consulting, regulated system validation, and QA program development.
 
